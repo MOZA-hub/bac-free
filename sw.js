@@ -1,7 +1,7 @@
 /* خطة المذاكرة — service worker */
-var VERSION = 'bacf-v2';
+var VERSION = 'bacf-v3';
 var SHELL = [
-  './', 'index.html', 'styles.css?v=21', 'app.js?v=21', 'code.js', 'manifest.webmanifest',
+  './', 'index.html', 'styles.css?v=20', 'app.js?v=20', 'code.js', 'manifest.webmanifest',
   'hero.jpg', 'icon.svg', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'
 ];
 var FONT_CACHE = 'mzf-fonts';
