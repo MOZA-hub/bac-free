@@ -1,8 +1,9 @@
 /* خطة المذاكرة — service worker */
-var VERSION = 'bacf-v10';
+var VERSION = 'bacf-v11';
 var SHELL = [
   './', 'index.html', 'styles.css?v=3', 'app.js?v=6', 'code.js', 'manifest.webmanifest',
-  'hero.jpg', 'icon.svg', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'
+  'hero.jpg', 'icon.svg', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png',
+  'eng/index.html', 'med/index.html', 'biz/index.html', 'arts/index.html'
 ];
 var FONT_CACHE = 'mzf-fonts';
 
@@ -64,10 +65,10 @@ self.addEventListener('fetch', function (ev) {
     ev.respondWith(
       fetch(req).then(function (res) {
         var copy = res.clone();
-        caches.open(VERSION).then(function (c) { c.put('index.html', copy); });
+        caches.open(VERSION).then(function (c) { c.put(req, copy); });
         return res;
       }).catch(function () {
-        return caches.match('index.html').then(function (hit) { return hit || caches.match('./'); });
+        return caches.match(req).then(function (hit) { return hit || caches.match('index.html'); });
       })
     );
     return;
