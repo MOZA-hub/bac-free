@@ -1090,6 +1090,7 @@
   wireSetup();
   wireSlotSelect();
   maybeSetup();
+  window.__dbg = {S: S, openSetup: openSetup, maybeSetup: maybeSetup, canUse: canUse, setupEl: setupEl, setSetupSeg: setSetupSeg, updateSetupHint: updateSetupHint};
   setInterval(checkBell, 30000);
   if (S.imported) { toast('نقلت تقدمك من النسخة القديمة'); }
 
