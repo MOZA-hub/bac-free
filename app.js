@@ -7,7 +7,7 @@
   /* ====== كود الفتح ====== */
   /* الكود نفسه في code.js (سطر واحد هناك). ده احتياطي لو الملف مش موجود. */
   var ACCESS_CODE = window.MOZA_ACCESS_CODE || 'BAC2027';
-  var GATE_KEY = 'bac-free.unlocked';
+  var GATE_KEY = 'bac-free.unlocked' + ((window.MOZA_TRACK && window.MOZA_TRACK !== 'eng') ? '.' + window.MOZA_TRACK : '');
 
   /* ---------- 1. محتوى الخطة (سنة كاملة: 40 يوم × 5 أجزاء، بلوكات 20 يوم) ---------- */
   var PLAN = [
@@ -75,8 +75,8 @@
   var DAY_NAMES = ['الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'];
   var MONTH_NAMES = ['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
 
-  var KEY = 'bac-plan.v1';
-  var OLD_KEY = 'bac-plan.v0';
+  var KEY = 'bac-plan.v1' + ((window.MOZA_TRACK && window.MOZA_TRACK !== 'eng') ? '.' + window.MOZA_TRACK : '');
+  var OLD_KEY = 'bac-plan.v0' + ((window.MOZA_TRACK && window.MOZA_TRACK !== 'eng') ? '.' + window.MOZA_TRACK : '');
 
   /* نسخة مجانية كاملة: مفيش تجربة ولا قفل ولا سعر ولا لينك متجر */
 
